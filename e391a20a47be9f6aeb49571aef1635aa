@@ -6,8 +6,9 @@
     "d1tqd8ppvb4ro.cloudfront.net",
     "d368cuhccwysn0.cloudfront.net",
     "dp2l1bztx8f43.cloudfront.net",
-    "d3pwd137ql21v4.cloudfront.net"
+    "d3pwd137ql21v4.cloudfront.net",
+    "den9vylvff1yi.cloudfront.net"
   ],
   "healthPath": "/api/v1/health",
-  "updatedAt": "2026-12-02T13:31:07Z"
+  "updatedAt": "2026-12-02T13:48:21Z"
 }
