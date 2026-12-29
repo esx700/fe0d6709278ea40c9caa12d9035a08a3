@@ -3,8 +3,8 @@
   "domains": [
     "https://api.lynx-panel.com",
     "https://edge-relay-cf7.pages.dev",
-    "d3f8kn7s0pfyc9.cloudfront.net"
+    "https://d3f8kn7s0pfyc9.cloudfront.net"
   ],
   "healthPath": "/api/v1/health",
-  "updatedAt": "2026-12-26T11:39:47Z"
+  "updatedAt": "2026-12-29T09:26:53Z"
 }
